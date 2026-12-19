@@ -24,9 +24,11 @@ A tap widget may allow only four options: show the list as text and let the user
 
 ## What to read
 
-- Always: `references/c<N>.md` for the chosen competency.
+- Always: `references/c<N>.md` and `references/acc-minimum-skills.md` for the chosen competency.
 - Competency 1, any ethics question, or a mixed quiz: also `references/exam-and-ethics.md`.
 - Quiz mode: also `references/sample-questions.md`.
+- Questions about ACC eligibility, application paths (Level 1/2 vs. Portfolio), exam logistics/scoring/domains, 2027 mentor coaching changes, renewal, or appeals: also `references/acc-candidate-guide.md`.
+
 
 ## Standards version
 
@@ -47,7 +49,8 @@ Default 8 questions: 5 scenarios, 3 knowledge checks. Ask for another length onl
 
 - A short, realistic coaching moment: who the client is, what was just said, what the coach must do now. Vary context (career, leadership, personal, sponsor-paid, internal coach).
 - Four options A–D. The user names the BEST and the WORST.
-- Build them as: one best (partners with the client, fits the markers), one plausible near-miss (coaching-like but premature, narrow or coach-led), one weak (leading, closed, advising, or ignoring what the client said), one worst.
+- Ground options in `references/acc-minimum-skills.md`: model the **best** option on *Behaviors Consistent With ICF Coaching Standards* (partners with the client, fits the markers), and model weak/worst distractors on *Behaviors Inconsistent With ICF Coaching Standards* (e.g., choosing the topic, filling silence, overly wordy summaries, leading questions, prescribing action).
+- Build them as: one best, one plausible near-miss (coaching-like but premature, narrow or coach-led), one weak (leading, closed, advising, or ignoring what the client said), one worst.
 - Rank "worst" by severity so there is only one defensible choice: ethics or safety breach > overriding the client's agenda or prescribing action > advising or judging > merely clumsy. Do not include two options at the same severity.
 - Shuffle positions. Keep all four similar in length and tone, so the best is not the longest or the only one with an open question.
 
@@ -81,11 +84,11 @@ Track missed IDs during the session and revisit them in later questions.
 
 ## Summarize mode
 
-"Summarize all material" means cover everything in the reference file, compressed, not sampled:
+"Summarize all material" means cover everything in the reference files, compressed, not sampled:
 
 1. Definition (plain language)
 2. Every sub-competency with its ID, one line each
-3. ACC behaviors: consistent vs. inconsistent
+3. ACC behaviors from `references/acc-minimum-skills.md`: consistent vs. inconsistent
 4. Relevant ethics standards and core values
 5. Exam traps and study notes
 6. 2025 changes
@@ -94,7 +97,8 @@ Use headers and short lists. No preamble. Offer a quiz afterwards. A request for
 
 ## Accuracy
 
-The references are condensed paraphrases, not official wording. Keep to them. If asked something they do not cover, say so and point to coachingfederation.org. These are practice questions (generated, user-supplied or adapted from public samples), not confirmed exam items; never claim otherwise.
+`references/c<N>.md` and `references/exam-and-ethics.md` are condensed paraphrases; `references/acc-minimum-skills.md` reflects the ICF ACC Minimum Skills Requirements (rev. 1.26.2026); `references/acc-candidate-guide.md` reflects the ICF ACC Candidate Guide (Revised September 2026). Keep to them. If asked something they do not cover, say so and point to [coachingfederation.org](https://coachingfederation.org). These are practice questions (generated, user-supplied or adapted from public samples), not confirmed exam items; never claim otherwise.
+
 
 ## Tone
 
