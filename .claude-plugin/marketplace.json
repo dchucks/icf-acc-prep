@@ -1,0 +1,14 @@
+{
+  "name": "icf-acc-prep",
+  "description": "ICF ACC exam preparation skill and study references",
+  "owner": {
+    "name": "Debashish Chakrabarty"
+  },
+  "plugins": [
+    {
+      "name": "icf-acc-prep",
+      "source": "./plugins/icf-acc-prep",
+      "description": "ICF ACC exam prep guide, core competencies (C1–C8) and ethics"
+    }
+  ]
+}
